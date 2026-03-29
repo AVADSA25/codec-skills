@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-03-29",
+  "skills": [
+    {
+      "name": "bitcoin-price",
+      "description": "Check current Bitcoin price in USD",
+      "version": "1.0.0",
+      "author": "AVA Digital",
+      "verified": true,
+      "file": "skills/bitcoin_price.py",
+      "triggers": ["bitcoin price", "btc price", "check bitcoin"]
+    },
+    {
+      "name": "qr-generator",
+      "description": "Generate QR codes from text or URLs",
+      "version": "1.0.0",
+      "author": "AVA Digital",
+      "verified": true,
+      "file": "skills/qr_generator.py",
+      "triggers": ["generate qr", "make qr code", "qr code for"]
+    },
+    {
+      "name": "pomodoro",
+      "description": "Pomodoro timer with work/break cycles",
+      "version": "1.0.0",
+      "author": "AVA Digital",
+      "verified": true,
+      "file": "skills/pomodoro.py",
+      "triggers": ["start pomodoro", "pomodoro timer", "focus timer"]
+    },
+    {
+      "name": "password-generator",
+      "description": "Generate secure random passwords",
+      "version": "1.0.0",
+      "author": "AVA Digital",
+      "verified": true,
+      "file": "skills/password_generator.py",
+      "triggers": ["generate password", "new password", "random password"]
+    },
+    {
+      "name": "json-formatter",
+      "description": "Pretty-print and validate JSON text",
+      "version": "1.0.0",
+      "author": "AVA Digital",
+      "verified": true,
+      "file": "skills/json_formatter.py",
+      "triggers": ["format json", "pretty print json", "validate json"]
+    }
+  ]
+}
